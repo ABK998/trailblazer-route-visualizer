@@ -89,7 +89,7 @@ Ensure the following are installed:
 
 # 🔧 GLFW Setup
 
-Download GLFW binaries:
+Get All Required Libraries from Libs folder inside Repo:
 
 - Extract GLFW to:
 
