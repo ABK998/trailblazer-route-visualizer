@@ -1,0 +1,83 @@
+City,Closest_City_1,Distance_1_km,Closest_City_2,Distance_2_km,Closest_City_3,Distance_3_km,Closest_City_4,Distance_4_km,Closest_City_5,Distance_5_km
+Lahore,Muridke,25.3,Sheikhupura,35.7,Firozwala,39.8,Kamoke,45,Kot Abdul Malik,45.5
+Faisalabad,Jaranwala,33.6,Chiniot,34.9,Samundri,41.6,Gojra,48.1,Sangla Hill,48.9
+Rawalpindi,Taxila,25.3,Wah Cantonment,33.8,Fatehjang,40.3,Gujar Khan,46.7,Attock,67
+Gujranwala,Gujranwala Cantonment,2.2,Kamoke,21.3,Daska,23,Wazirabad,33,Firozwala,37.8
+Multan,Muzaffargarh,31.3,Shujabad,38.4,Khanewal,44.3,Kot Addu,59.9,Lodhran,73.3
+Sargodha,Lalian,31.1,Khushab,38.2,Chiniot,49.7,Faisalabad,83.4,Sangla Hill,86.9
+Sialkot,Daska,24.7,Pasrur,29,Jalalpur Jattan,33.9,Gujrat,42.8,Wazirabad,42.9
+Bahawalpur,Lodhran,16.1,Kahror Pacca,34,Jalal Pur Pirwala,47.1,Ahmadpur East,49.9,Mailsi,65.6
+Jhang,Toba Tek Singh,36.5,Gojra,37.2,Samundri,64.4,Kamalia,67.8,Faisalabad,74.2
+Sheikhupura,Firozwala,16.4,Kot Abdul Malik,17.1,Muridke,27.4,Lahore,35.7,Kamoke,36.9
+Gujrat,Kunjah,10.2,Wazirabad,14.3,Jalalpur Jattan,14.6,Lala Musa,18.3,Daska,37.5
+Sahiwal,Okara,37,Arifwala,42.3,Kamalia,44.4,Pakpattan,44.9,Samundri,45.9
+Okara,Renala Khurd,15.2,Dipalpur,24,Hujra Shah Muqeem,34.8,Sahiwal,37,Haveli Lakha,44
+Rahimyar Khan,Sadiqabad,20.7,Rajanpur,76.1,Alipur,122.4,Ahmadpur East,123.5,Jatoi,137.7
+Dera Ghazi Khan,Jampur,46.1,Muzaffargarh,53.3,Kot Addu,55.5,Jatoi,64,Shujabad,66.1
+Kasur,Allahabad,37.4,Phulanagar,46.6,Lahore,52.9,Pattoki,57.9,Hujra Shah Muqeem,73.6
+Wah Cantonment,Taxila,8.6,Fatehjang,25.2,Rawalpindi,33.8,Attock,35.5,Gujar Khan,77.1
+Burewala,Vehari,32,Mian Channu,41.9,Arifwala,42.5,Chishtian,45.8,Hasilpur,52.8
+Hafizabad,Kot Abdul Malik,35.9,Firozwala,42.1,Sangla Hill,45.7,Gujranwala Cantonment,47.5,Sheikhupura,48.7
+Chiniot,Lalian,20.5,Faisalabad,34.9,Sangla Hill,46.9,Sargodha,49.7,Jaranwala,60
+Jhelum,Sarai Alamgir,4.7,Lala Musa,34.4,Mandi Bahauddin,45.2,Kunjah,51.8,Gujar Khan,52.4
+Kamoke,Gujranwala Cantonment,19.6,Muridke,19.8,Gujranwala,21.3,Firozwala,21.5,Kot Abdul Malik,25.6
+Khanewal,Mian Channu,43.1,Multan,44.3,Vehari,49.2,Mailsi,60.4,Burewala,70.6
+Sadiqabad,Rahimyar Khan,20.7,Rajanpur,90.6,Alipur,141.5,Ahmadpur East,144.1,Jampur,155.3
+Muridke,Kamoke,19.8,Firozwala,20.2,Lahore,25.3,Kot Abdul Malik,26.8,Sheikhupura,27.4
+Bahawal Nagar,Arifwala,37.2,Pakpattan,41.2,Chishtian,44.2,Haroonabad,44.3,Burewala,60.9
+Muzaffargarh,Shujabad,23.3,Multan,31.3,Kot Addu,49.5,Dera Ghazi Khan,53.3,Jalal Pur Pirwala,62.3
+Mandi Bahauddin,Sarai Alamgir,43.4,Jhelum,45.2,Lala Musa,45.3,Kunjah,46.1,Gujrat,54.7
+Daska,Gujranwala,23,Sialkot,24.7,Gujranwala Cantonment,25.1,Wazirabad,29.3,Pasrur,30.5
+Pakpattan,Haveli Lakha,31.4,Arifwala,31.5,Bahawal Nagar,41.2,Dipalpur,43.5,Sahiwal,44.9
+Chakwal,Gujar Khan,54.5,Mandi Bahauddin,70.2,Fatehjang,73,Rawalpindi,79.5,Jhelum,80.5
+Gojra,Samundri,27.2,Toba Tek Singh,27.5,Jhang,37.2,Kamalia,47,Faisalabad,48.1
+Vehari,Mailsi,31.8,Burewala,32,Hasilpur,43,Mian Channu,44.1,Khanewal,49.2
+Ahmadpur East,Jalal Pur Pirwala,41,Alipur,42.7,Bahawalpur,49.9,Jatoi,54.5,Lodhran,56.6
+Chishtian,Hasilpur,31.5,Haroonabad,34,Bahawal Nagar,44.2,Burewala,45.8,Vehari,56.3
+Samundri,Gojra,27.2,Faisalabad,41.6,Toba Tek Singh,45.6,Sahiwal,45.9,Kamalia,47
+Attock,Fatehjang,34.2,Wah Cantonment,35.5,Taxila,43.8,Rawalpindi,67,Chakwal,103.6
+Firozwala,Kot Abdul Malik,6.6,Sheikhupura,16.4,Muridke,20.2,Kamoke,21.5,Gujranwala Cantonment,35.6
+Jaranwala,Faisalabad,33.6,Sangla Hill,41.3,Renala Khurd,53.8,Samundri,53.9,Pattoki,54
+Hasilpur,Chishtian,31.5,Mailsi,37.8,Vehari,43,Burewala,52.8,Haroonabad,57.6
+Kamalia,Toba Tek Singh,31.3,Mian Channu,42.6,Sahiwal,44.4,Samundri,47,Gojra,47
+Gujranwala Cantonment,Gujranwala,2.2,Kamoke,19.6,Daska,25.1,Wazirabad,34.3,Firozwala,35.6
+Arifwala,Pakpattan,31.5,Bahawal Nagar,37.2,Sahiwal,42.3,Burewala,42.5,Chishtian,58.7
+Kot Abdul Malik,Firozwala,6.6,Sheikhupura,17.1,Kamoke,25.6,Muridke,26.8,Hafizabad,35.9
+Jatoi,Alipur,17.1,Jalal Pur Pirwala,29,Jampur,33.2,Shujabad,53.2,Ahmadpur East,54.5
+Jampur,Jatoi,33.2,Alipur,42.2,Dera Ghazi Khan,46.1,Jalal Pur Pirwala,61.6,Rajanpur,65.3
+Wazirabad,Kunjah,12.7,Gujrat,14.3,Jalalpur Jattan,25.5,Daska,29.3,Lala Musa,30.7
+Layyah,Taunsa,39.6,Kot Addu,54.8,Bhakkar,74.8,Multan,101.4,Muzaffargarh,101.9
+Shujabad,Muzaffargarh,23.3,Multan,38.4,Jalal Pur Pirwala,41.9,Lodhran,50.4,Jatoi,53.2
+Haroonabad,Chishtian,34,Bahawal Nagar,44.3,Hasilpur,57.6,Arifwala,75.9,Burewala,77.6
+Jalalpur Jattan,Gujrat,14.6,Lala Musa,24.3,Kunjah,24.7,Wazirabad,25.5,Sialkot,33.9
+Lodhran,Bahawalpur,16.1,Kahror Pacca,29.1,Jalal Pur Pirwala,40.4,Shujabad,50.4,Ahmadpur East,56.6
+Kot Addu,Taunsa,39.6,Muzaffargarh,49.5,Layyah,54.8,Dera Ghazi Khan,55.5,Multan,59.9
+Mian Channu,Burewala,41.9,Kamalia,42.6,Khanewal,43.1,Vehari,44.1,Toba Tek Singh,60.2
+Khushab,Sargodha,38.2,Lalian,67.3,Mianwali,82.4,Chakwal,85.2,Chiniot,87.2
+Rajanpur,Alipur,64.1,Jampur,65.3,Jatoi,74.3,Rahimyar Khan,76.1,Ahmadpur East,90.2
+Taxila,Wah Cantonment,8.6,Rawalpindi,25.3,Fatehjang,27.3,Attock,43.8,Gujar Khan,69.7
+Bhakkar,Layyah,74.8,Taunsa,109.7,Mianwali,115.8,Jhang,125.3,Kot Addu,129
+Narowal,Pasrur,26.5,Shakargarh,32.3,Sialkot,54.7,Daska,55.2,Kamoke,62.9
+Mianwali,Khushab,82.4,Bhakkar,115.8,Sargodha,119.6,Chakwal,129.3,Lalian,145.3
+Shakargarh,Narowal,32.3,Pasrur,46.3,Sialkot,64.9,Daska,76.3,Gujranwala,91.2
+Mailsi,Vehari,31.8,Kahror Pacca,31.9,Hasilpur,37.8,Khanewal,60.4,Lodhran,60.4
+Alipur,Jatoi,17.1,Jalal Pur Pirwala,32.9,Jampur,42.2,Ahmadpur East,42.7,Rajanpur,64.1
+Toba Tek Singh,Gojra,27.5,Kamalia,31.3,Jhang,36.5,Samundri,45.6,Mian Channu,60.2
+Dipalpur,Hujra Shah Muqeem,17.8,Haveli Lakha,22.9,Renala Khurd,23.5,Okara,24,Pakpattan,43.5
+Haveli Lakha,Dipalpur,22.9,Pakpattan,31.4,Hujra Shah Muqeem,33.1,Okara,44,Renala Khurd,46.4
+Lala Musa,Gujrat,18.3,Kunjah,19.4,Jalalpur Jattan,24.3,Sarai Alamgir,29.6,Wazirabad,30.7
+Pattoki,Allahabad,26.6,Phulanagar,27.4,Renala Khurd,29.2,Hujra Shah Muqeem,31.1,Dipalpur,43.7
+Phulanagar,Pattoki,27.4,Allahabad,35.5,Kasur,46.6,Lahore,50.3,Sheikhupura,52.6
+Taunsa,Kot Addu,39.6,Layyah,39.6,Dera Ghazi Khan,72.1,Muzaffargarh,87.4,Multan,99.1
+Pasrur,Narowal,26.5,Sialkot,29,Daska,30.5,Gujranwala,45.5,Shakargarh,46.3
+Gujar Khan,Rawalpindi,46.7,Jhelum,52.4,Chakwal,54.5,Sarai Alamgir,57,Taxila,69.7
+Sangla Hill,Jaranwala,41.3,Hafizabad,45.7,Chiniot,46.9,Sheikhupura,48.4,Faisalabad,48.9
+Sarai Alamgir,Jhelum,4.7,Lala Musa,29.6,Mandi Bahauddin,43.4,Kunjah,47.2,Gujrat,47.9
+Renala Khurd,Okara,15.2,Dipalpur,23.5,Hujra Shah Muqeem,25.5,Pattoki,29.2,Haveli Lakha,46.4
+Hujra Shah Muqeem,Dipalpur,17.8,Renala Khurd,25.5,Pattoki,31.1,Haveli Lakha,33.1,Okara,34.8
+Lalian,Chiniot,20.5,Sargodha,31.1,Faisalabad,52.4,Sangla Hill,65.1,Khushab,67.3
+Kahror Pacca,Lodhran,29.1,Mailsi,31.9,Bahawalpur,34,Hasilpur,62,Vehari,62.7
+Kunjah,Gujrat,10.2,Wazirabad,12.7,Lala Musa,19.4,Jalalpur Jattan,24.7,Daska,41.4
+Jalal Pur Pirwala,Jatoi,29,Alipur,32.9,Lodhran,40.4,Ahmadpur East,41,Shujabad,41.9
+Fatehjang,Wah Cantonment,25.2,Taxila,27.3,Attock,34.2,Rawalpindi,40.3,Gujar Khan,70.3
+Allahabad,Pattoki,26.6,Phulanagar,35.5,Hujra Shah Muqeem,36.3,Kasur,37.4,Renala Khurd,50

@@ -1,0 +1,7 @@
+bin/
+obj/
+*.exe
+*.o
+.vscode/
+gui.depend
+gui.layout
